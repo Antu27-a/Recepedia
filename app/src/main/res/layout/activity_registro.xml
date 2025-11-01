@@ -1,0 +1,141 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:context=".RegistroActivity">
+
+        <!-- Título "Recepedia" -->
+        <TextView
+            android:id="@+id/textView9"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Recepedia"
+            android:textSize="50sp"
+            android:textStyle="bold"
+            android:layout_marginTop="40dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Subtítulo "Crea una cuenta" -->
+        <TextView
+            android:id="@+id/textView10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Crea una cuenta"
+            android:textSize="25sp"
+            android:layout_marginTop="40dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/textView9" />
+
+        <!-- Instrucción debajo del subtítulo -->
+        <TextView
+            android:id="@+id/textView11"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ingresa tu correo electrónico\nPara registrarte en esta aplicación"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:lineSpacingExtra="8sp"
+            android:layout_marginTop="20dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/textView10" />
+
+        <!-- Campo de entrada para el usuario -->
+        <EditText
+            android:id="@+id/etusuario"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginStart="36dp"
+            android:layout_marginEnd="36dp"
+            android:background="@drawable/editar_texto_borde"
+            android:hint="usuario"
+            android:inputType="text"
+            android:padding="16dp"
+            android:textColor="#333333"
+            android:textColorHint="#A0A0A0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/textView11" />
+
+        <!-- Campo de entrada para el correo electrónico -->
+        <EditText
+            android:id="@+id/etcorreo"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="36dp"
+            android:layout_marginEnd="36dp"
+            android:background="@drawable/editar_texto_borde"
+            android:hint="correo electrónico@dominio.com"
+            android:inputType="textEmailAddress"
+            android:padding="16dp"
+            android:textColor="#333333"
+            android:textColorHint="#A0A0A0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/etusuario" />
+
+        <!-- Campo de entrada para la contraseña -->
+        <EditText
+            android:id="@+id/etcontraseña"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="36dp"
+            android:layout_marginEnd="36dp"
+            android:background="@drawable/editar_texto_borde"
+            android:hint="contraseña"
+            android:inputType="textPassword"
+            android:padding="16dp"
+            android:textColor="#333333"
+            android:textColorHint="#A0A0A0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/etcorreo" />
+
+        <!-- Campo de entrada para confirmar contraseña -->
+        <EditText
+            android:id="@+id/etconfcontraseña"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="36dp"
+            android:layout_marginEnd="36dp"
+            android:background="@drawable/editar_texto_borde"
+            android:hint="confirmar contraseña"
+            android:inputType="textPassword"
+            android:padding="16dp"
+            android:textColor="#333333"
+            android:textColorHint="#A0A0A0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/etcontraseña" />
+
+        <!-- Botón "Continuar" -->
+        <Button
+            android:id="@+id/btncrearcuenta"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="30dp"
+            android:backgroundTint="@color/black"
+            android:text="Continuar"
+            android:textColor="@color/white"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/etconfcontraseña" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
+

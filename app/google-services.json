@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "322008821465",
+    "project_id": "recepedia-b88b2",
+    "storage_bucket": "recepedia-b88b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322008821465:android:98e9be9d062ad445a958c8",
+        "android_client_info": {
+          "package_name": "com.example.recepedia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPPRoQDSC_n5OCllYdJM1ej1XwidUCBCE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
